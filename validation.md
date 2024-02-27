@@ -13,3 +13,6 @@
 
 
 ![projectStyleVal](https://github.com/helguera94/CS351Project1/assets/59626610/f8e91611-8d51-4e46-a8f4-9a275a84432e)
+
+
+![p1Val](https://github.com/helguera94/CS351Project1/assets/59626610/1da180f6-4187-4f28-8913-8633cce9ffa8)
