@@ -2,7 +2,7 @@
 Zoom Out
 ![zoomOut](https://github.com/helguera94/CS351Project1/assets/59626610/11714670-a462-488a-a52e-b8ec9f6cbf4a)
 
-Zoom In
+Zoom In used bootstrap by using button type = "Button" which creates a button when zoomed in. data-toggle="collapse" will make the navigation bar disappear.
 
 
 ![zoomIn](https://github.com/helguera94/CS351Project1/assets/59626610/abfa4103-4d4e-4abc-8c46-a4ed5258903f)
